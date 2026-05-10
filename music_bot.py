@@ -367,4 +367,4 @@ async def on_setup():
     await bot.add_cog(Music(bot))
 
 bot.setup_hook = on_setup
-bot.run(os.getenv('TOKEN'))
+bot.run(getenv('TOKEN'))
